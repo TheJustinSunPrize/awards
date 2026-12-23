@@ -1236,7 +1236,7 @@ The **No.** column runs consecutively from **JSP-000001** to **JSP-001072** in d
 | JSP-001046 | [Grothendieck–Teichmüller conjecture](catalog-1001-1022.md#JSP-001046) | Open | No | [See MathDB pilot](mathdb-pilot.md#pilot-register) |  |  |
 | JSP-001047 | [Deligne's absolute Hodge conjecture](catalog-1001-1022.md#JSP-001047) | Open | No | [See MathDB pilot](mathdb-pilot.md#pilot-register) |  |  |
 | JSP-001048 | [Mumford–Tate conjecture for abelian varieties over number fields](catalog-1001-1022.md#JSP-001048) | Open | No | [See MathDB pilot](mathdb-pilot.md#pilot-register) |  |  |
-| JSP-001049 | [Effective Mordell conjecture for curves of genus at least two](catalog-1001-1022.md#JSP-001049) | Open | No | [See MathDB pilot](mathdb-pilot.md#pilot-register) |  |  |
+| JSP-001049 | [Effective Mordell conjecture for curves of genus at least two](catalog-1001-1022.md#JSP-001049) | Solved | Yes | [See MathDB pilot](mathdb-pilot.md#pilot-register) |  |  |
 | JSP-001050 | [Quasi-Riemann hypothesis](catalog-1001-1022.md#JSP-001050) | Solved | Yes | Yes | Unclaimed | Unclaimed |
 | JSP-001051 | [Nagata conjecture and maximal Seshadri constants on complex surfaces](catalog-1001-1022.md#JSP-001051) | Solved | Yes | Yes | Unclaimed | Unclaimed |
 | JSP-001052 | [Falconer distance conjecture](catalog-1001-1022.md#JSP-001052) | Solved | Yes | Yes | Unclaimed | Unclaimed |
